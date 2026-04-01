@@ -1,0 +1,8 @@
+//use to call another constructor with same name
+this()
+
+this //use to peroform operation as a instance variable
+
+private  //encapsulation or to keep data private
+
+setter and getter // to set and get name

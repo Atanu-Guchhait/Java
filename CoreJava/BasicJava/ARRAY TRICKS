@@ -1,0 +1,30 @@
+// compare to array
+import java.util.Arrays;
+Arrays.equals(arr1,arr2);
+
+//user input Array
+int arr[]=new int[size];
+
+for(int i=0;i<size;i++){
+    arr[i]=obj.nextInt();
+}
+
+//print whole array at a time
+import java.util.Arrays;
+System.out.print(Arrays.toString(arr));
+
+//to check existence of an item in array
+Arrays.asList(arrName).contains(element)
+Arrays.contains(arr,element)
+
+//To get the index of an element in java
+Arrays.indexOf(arr,ele)
+
+// sort array elements 
+Arrays.sort(arr);
+
+Address of 1D array = Base Address + (indexNO - lower Index no)*size of Data type
+Address of 2D array = Base Address +((i-lower bound of r)) * noOfColumns + (j-lb column)
+
+arr(arr1,0,arr2,0,arr1.length)
+arr(arr3,0,arr2,arr.length,)

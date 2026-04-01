@@ -1,0 +1,74 @@
+<<<<<<<<<<<<<<<<<<<String Tricks >>>>>>>>>>>>>>>>>>>
+
+String str = "Hello World";  //immutable string
+
+//convert String to charecter Array >>>>
+char arr[]=str.toCharArray();
+
+//Sort the charcter Array:
+import java.util.Arrays;
+Arrays.sort(arr);
+
+//remove white space 
+str.strip();
+str.trim();  //only side
+
+//every where remove white space
+String str = "Atanu Guchhait";
+str = str.replaceAll(" ", "");
+System.out.print(str);
+
+//space in input string
+str = obj.nextLine();
+
+//user input charrecter
+System.out.print("Enter a char : ");
+char c = obj.next().charAt(0);
+
+//mutable string
+StringBuilder()
+StringBuffer()
+System.out.println(str1.capacity());//capacity
+System.out.println(str1.length());//contain char
+System.out.print(str1.charAt(0));//index char
+str1.append("Atanu")//for mutable string
+str1.setCharAt(0,'a');//set char at index
+System.out.println(str1.reverse());//reverse the string
+str1.trimToSize();//trim capacity to the existing char
+
+//integer number to String convert
+Integer.toString(number);
+String.valueOf(number);
+
+//String to number convert
+Integer.valueOf(str);
+Integer.parseInt(str);
+Integer.parseInt(str,radix);
+
+//integer to binaryString
+Integer.toBinaryString
+
+//string concat method
+string >  + or concat method;
+StringBuilder 0r StringBuffer  > append method
+
+// Immutable string 
+str.toLowercase();
+str.toUpperCase();
+str1.equals(str1);
+str1.equalsIgnoreCase();
+str1.comapareTo(str2)
+
+str1.indexOf(char);
+str1.lastIndexOf(char);
+str1.concat(str2);
+str.charAt(index);
+str.toCharArray();
+str.subString(int startindex);
+str.subString(int startIndex, int lastIndex);
+str1 == str2
+str.trim();
+str.strip();
+str1.contains(char ch);
+str.startsWith();
+
